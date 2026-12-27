@@ -1,0 +1,1 @@
+Word frequencies: wordfreq by Robyn Speer, data CC BY-SA 4.0, https://github.com/rspeer/wordfreq
